@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [rhcp011235](https://github.com/rhcp011235) project's [Windows_PurpleMode_A12-CFG](https://github.com/rhcp011235/Windows_PurpleMode_A12-CFG). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # Device CFG Tool
 
 Windows utility for device recovery, DIAG boot, syscfg read/write, and erase workflows.
